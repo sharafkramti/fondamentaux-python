@@ -15,3 +15,11 @@
 5. Quelle température l'eau doit-elle atteindre,  Comment savoir si elle est suffisamment chaude 
 6. Quelle quantité de sucre faut-il ajouter 
 7. Quelle quantité de lait faut-il ajouter 
+# Que se passe-t-il si on inverse deux étapes (par exemple « verser l'eau » et « faire bouillir l'eau ») 
+
+Si on inverse deux étapes dans la préparation du thé, cela peut provoquer une erreur dans le l'algorithme et empêcher d'obtenir le résultat attendu.
+
+# Votre algorithme fonctionne-t-il s'il n'y a plus de sachet de thé ? Qu'ajouteriez-vous ?
+Non, l'algorithme ne fonctionne pas correctement s'il n'y a plus de sachet de thé, car il ne prévoit pas cette situation.
+1. il faut ajouter une condition pour vérifier la disponibilité du thé avant la préparation
+2. Si aucun sachet n'est disponible : acheter une autre boîte de thé ou choisir un autre type de thé.
