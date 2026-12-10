@@ -27,9 +27,9 @@ Non, l'algorithme ne fonctionne pas correctement s'il n'y a plus de sachet de th
 1. Calculer le prix TTC d'un produit à partir de son prix hors taxe (TVA à 5,5 %).
 | Element | contenu |
 |---|---|
-| entrées | prix_hors_taxe, taux_de_tva |
-| traitement | prix_hors_taxe + prix_hors_taxe * taux_de_tva |
-| sortie | prix_ttc |
+| entrées | prix hors taxe, taux de tva |
+| traitement | prix_hors taxe + prix hors taxe * taux de tva |
+| sortie | prix ttc |
 
 2. Trouver le produit le plus vendu de la semaine dans une liste de ventes.
 
@@ -37,4 +37,15 @@ Non, l'algorithme ne fonctionne pas correctement s'il n'y a plus de sachet de th
 |---|---|
 | entrées | Liste des produits vendus par semaine avec le nom de chaque produit. |
 | traitement | Quantité maximale vendue pour chaque produit par semaine. |
-| sortie | Produit le plus vendu. | |
+| sortie | Produit le plus vendu. | 
+3. Dire si un magasin a atteint son objectif de chiffre d'affaires du mois.
+
+| Element | contenu |
+|---|---|
+| entrées | Chiffre d'affaires réalisé pendant le mois et chiffre d'affaires fixé comme objectif.  |
+| traitement | Chiffre d'affaires réalisé − chiffre d'affaires objectif.|
+| sortie |Si la valeur est positive ou nulle, l'objectif est atteint. Sinon, il y a un déficit. |
+
+# Question de réflexion  : dans le besoin n° 2, de quelle information avez-vous besoin pour chaque vente ? Qu'est-ce qui pourrait poser problème dans les données réelles ?
+1. Pour chaque vente, j'ai besoin de connaître les données d'entrée et de comprendre l'objectif attendu (la sortie) afin de déterminer le traitement à effectuer.
+2. Dans le cas des données réelles, je pense que la taille et la qualité des données, ainsi que les traitements à effectuer, peuvent poser des problèmes.
