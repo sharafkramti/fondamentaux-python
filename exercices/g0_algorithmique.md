@@ -125,7 +125,6 @@ Début
     Prix total ← montant commande + Frais livraison
 
     Afficher Prix Total
-
 Fin
 
 
@@ -134,3 +133,8 @@ Fin
 
 
 ![logigrammme](captures/logigramme.png)
+
+# Questions de reflexion
+1. Combien de losanges (décisions) contient votre logigramme ? Pourquoi ce nombre ?
+2. Testez votre algorithme avec trois cas : 75 € à Riom, 40 € à Clermont-Ferrand, 40 € à Issoire. Obtenez-vous 75 €, 43 € et 46,50 € ?
+3. Que se passe-t-il si la ville est écrite « clermont-ferrand » en minuscules ? Est-ce un problème d'algorithme ou de données ?
