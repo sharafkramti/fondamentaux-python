@@ -104,3 +104,33 @@ Fin
 Si toutes les ventes étaient négatives [-20 €, -50 €, -10 € et -30 €], le programme afficherait 0 €, car aucun montant négatif n'est supérieur à 0.
 Cela donnerait un résultat incorrect, puisque le montant maximum réel est -10 €.
 2. Dans le premier cas, j'ai utilisé les briques Séquence. Dans le deuxième cas, j'ai utilisé les briques Variable, Condition et Répétition. Enfin, dans le troisième cas, j'ai utilisé les briques, Variable, Condition et Répétition.
+# Application 0.4 - Dessiner la livraison gratuite
+# 1.  Pseudo-code
+Début
+
+    Lire montant commande
+    Lire ville
+
+    Si montant commande >= 60 euros Alors
+        Frais livraison ← 0
+
+    Sinon Si Ville = "Clermont Ferrand" Alors
+        Frais livraison ← 3 euros
+
+    Sinon
+        Frais livraison ← 6,5 euro
+
+    Fin Si
+
+    Prix total ← montant commande + Frais livraison
+
+    Afficher Prix Total
+
+Fin
+
+
+# 2. Le logigramme
+
+
+
+![logigrammme](captures/logigramme.png)
