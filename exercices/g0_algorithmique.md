@@ -25,6 +25,7 @@ Non, l'algorithme ne fonctionne pas correctement s'il n'y a plus de sachet de th
 2. Si aucun sachet n'est disponible : acheter une autre boîte de thé ou choisir un autre type de thé.
 # 2 Entrées, traitement, sorties
 1. Calculer le prix TTC d'un produit à partir de son prix hors taxe (TVA à 5,5 %).
+
 | Element | contenu |
 |---|---|
 | entrées | prix hors taxe, taux de tva |
@@ -38,6 +39,7 @@ Non, l'algorithme ne fonctionne pas correctement s'il n'y a plus de sachet de th
 | entrées | Liste des produits vendus par semaine avec le nom de chaque produit. |
 | traitement | Quantité maximale vendue pour chaque produit par semaine. |
 | sortie | Produit le plus vendu. | 
+
 3. Dire si un magasin a atteint son objectif de chiffre d'affaires du mois.
 
 | Element | contenu |
