@@ -55,8 +55,7 @@ Non, l'algorithme ne fonctionne pas correctement s'il n'y a plus de sachet de th
 1. Le prix TTC : lire un prix hors taxe, calculer et afficher le prix TTC (TVA 5,5 %).
 
 Début
-     
-     lire le prix Hor taxe
+        lire le prix Hor taxe
      TVA <- 5.5
      Prix TTC <- Prix hors taxe (1+TVA/100)
      Affichez Prix TTC
@@ -65,7 +64,6 @@ Fin
 2. Le nombre de grosses ventes : à partir d'une liste de montants, compter combien de ventes dépassent 20 €.     
 
 Début
-
     Lire la liste des montants des ventes
 
     Compteur ← 0
@@ -79,13 +77,11 @@ Début
     Fin Pour
 
     Afficher Compteur (liste des ventes >= 20 euros)
-
 Fin
 
 3. La vente la plus élevée : à partir d'une liste de montants, trouver le montant maximum sans utiliser de fonction toute faite. Indice : gardez dans une variable « le plus grand vu jusqu'ici ».
 
 Début
-
     Lire la liste des mentant les plus élevés
 
     Max montant ← premier montant de la liste
@@ -101,5 +97,4 @@ Début
     Fin Pour
 
     Afficher Max montant
-
 Fin
