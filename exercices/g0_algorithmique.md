@@ -98,3 +98,9 @@ Début
 
     Afficher Max montant
 Fin
+
+# 1 Questions de réflexion:
+1. J'ai initialisé la variable Max montant avec le premier montant de la liste des vente
+Si toutes les ventes étaient négatives [-20 €, -50 €, -10 € et -30 €], le programme afficherait 0 €, car aucun montant négatif n'est supérieur à 0.
+Cela donnerait un résultat incorrect, puisque le montant maximum réel est -10 €.
+2. Dans le premier cas, j'ai utilisé les briques Séquence. Dans le deuxième cas, j'ai utilisé les briques Variable, Condition et Répétition. Enfin, dans le troisième cas, j'ai utilisé les briques, Variable, Condition et Répétition.
