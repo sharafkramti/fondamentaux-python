@@ -24,8 +24,17 @@ Non, l'algorithme ne fonctionne pas correctement s'il n'y a plus de sachet de th
 1. il faut ajouter une condition pour vérifier la disponibilité du thé avant la préparation
 2. Si aucun sachet n'est disponible : acheter une autre boîte de thé ou choisir un autre type de thé.
 # 2 Entrées, traitement, sorties
+1. Calculer le prix TTC d'un produit à partir de son prix hors taxe (TVA à 5,5 %).
 | Element | contenu |
 |---|---|
 | entrées | prix_hors_taxe, taux_de_tva |
 | traitement | prix_hors_taxe + prix_hors_taxe * taux_de_tva |
 | sortie | prix_ttc |
+
+2. Trouver le produit le plus vendu de la semaine dans une liste de ventes.
+
+| Element | contenu |
+|---|---|
+| entrées | Liste des produits vendus par semaine avec le nom de chaque produit. |
+| traitement | Quantité maximale vendue pour chaque produit par semaine. |
+| sortie | Produit le plus vendu. | |
