@@ -26,6 +26,6 @@ Non, l'algorithme ne fonctionne pas correctement s'il n'y a plus de sachet de th
 # 2 Entrées, traitement, sorties
 | Element | contenu |
 |---|---|
-| entrees | prix_hors_taxe, taux_de_tva |
+| entrées | prix_hors_taxe, taux_de_tva |
 | traitement | prix_hors_taxe + prix_hors_taxe * taux_de_tva |
 | sortie | prix_ttc |
