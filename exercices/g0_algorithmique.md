@@ -1,4 +1,4 @@
-# Algorithme pour préparer un thé
+# 1 Algorithme pour préparer un thé
 1. Avoir une cuisinière ou une bouilloire pour chauffer l’eau.
 2. Préparer un récipient pour faire bouillir l’eau, par exemple une théière.
 3. Mettre le thé dans l’eau bouillante.
@@ -51,3 +51,55 @@ Non, l'algorithme ne fonctionne pas correctement s'il n'y a plus de sachet de th
 # Question de réflexion  : dans le besoin n° 2, de quelle information avez-vous besoin pour chaque vente ? Qu'est-ce qui pourrait poser problème dans les données réelles ?
 1. Pour chaque vente, j'ai besoin de connaître les données d'entrée et de comprendre l'objectif attendu (la sortie) afin de déterminer le traitement à effectuer.
 2. Dans le cas des données réelles, je pense que la taille et la qualité des données, ainsi que les traitements à effectuer, peuvent poser des problèmes.
+# Application 0.3 - Écrire vos premiers pseudo-codes
+1. Le prix TTC : lire un prix hors taxe, calculer et afficher le prix TTC (TVA 5,5 %).
+
+Début
+     
+     lire le prix Hor taxe
+     TVA <- 5.5
+     Prix TTC <- Prix hors taxe (1+TVA/100)
+     Affichez Prix TTC
+Fin
+
+2. Le nombre de grosses ventes : à partir d'une liste de montants, compter combien de ventes dépassent 20 €.     
+
+Début
+
+    Lire la liste des montants des ventes
+
+    Compteur ← 0
+
+    Pour chaque Montant dans la liste des ventes faire
+
+        Si Montant >= 20 euros Alors
+            Compteur ← Compteur + 1
+        Fin Si
+
+    Fin Pour
+
+    Afficher Compteur (liste des ventes >= 20 euros)
+
+Fin
+
+3. La vente la plus élevée : à partir d'une liste de montants, trouver le montant maximum sans utiliser de fonction toute faite. Indice : gardez dans une variable « le plus grand vu jusqu'ici ».
+
+Début
+
+    Lire la liste des mentant les plus élevés
+
+    Max montant ← premier montant de la liste
+
+    Pour chaque montant dans la liste faire
+
+        Si montant > max montant Alors
+
+            Max montant ← montant
+
+        Fin Si
+
+    Fin Pour
+
+    Afficher Max montant
+
+Fin
