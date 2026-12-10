@@ -23,3 +23,9 @@ Si on inverse deux étapes dans la préparation du thé, cela peut provoquer une
 Non, l'algorithme ne fonctionne pas correctement s'il n'y a plus de sachet de thé, car il ne prévoit pas cette situation.
 1. il faut ajouter une condition pour vérifier la disponibilité du thé avant la préparation
 2. Si aucun sachet n'est disponible : acheter une autre boîte de thé ou choisir un autre type de thé.
+# 2 Entrées, traitement, sorties
+| Element | contenu |
+|---|---|
+| entrees | prix_hors_taxe, taux_de_tva |
+| traitement | prix_hors_taxe + prix_hors_taxe * taux_de_tva |
+| sortie | prix_ttc |
