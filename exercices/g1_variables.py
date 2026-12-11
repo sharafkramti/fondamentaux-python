@@ -31,3 +31,13 @@ print(type(nb_clients))
 print (type(panier_moyen))
 print(type(objectif_atteint))
 print(type(code_postal))
+
+#------------ Question de reflexion------------
+# 1. Le code postal doit être stocké dans une chaîne de caractères str, car il n'est pas utilisé pour effectuer des calculs.
+
+# 2.Le numéro de téléphone doit également être stocké dans une chaîne de caractères str, car il peut commencer par 0 et n'est pas utilisé pour effectuer des calculs.
+
+#L'âge doit être stocké dans un entier (int), car il peut être utilisé pour calculer, par exemple, la tranche d'âge d'une population.
+
+#La note doit être stockée dans un nombre (float ou int), afin de pouvoir effectuer des calculs, comme le calcul d'une moyenne.
+# 
