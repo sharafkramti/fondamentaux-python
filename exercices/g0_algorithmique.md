@@ -144,3 +144,13 @@ Cas 2 : Clermont-Ferrand:  Pour une commande de 40 €, le montant est inférieu
 Cas 3 : Issoire:  Pour une commande de 40 €, le montant est inférieur à 60 €. Comme Issoire n'appartient pas à Clermont-Ferrand, les frais de livraison sont de 6,50 €. Le prix total à payer est donc de 46,50 €.
 
 3. Je pense que si le nom de la ville « Clermont-Ferrand » est écrit en minuscules, le programme risque de ne pas reconnaître la ville. Cela peut entraîner un problème lors du traitement des données.
+
+# Vérifier un algorithme avec un tableau de suivi
+
+| Etape | Montant |  ville|   Frais de livraison | Prix totle de commande  | Totale cumulé |
+|---|---|
+| Initialisation |  -  | - |   - |- | 0 |
+| Tour 1 |  -  | Riom |   6.5 |18.5 | 18.5 |
+| Tour 2 |   30  | Clermont Ferrand |   3 | 33 | 51.5 |
+| Tour 3 |   8 | Issoire |   6.5 | 14.5 | 66 |   
+| Fin de boucle, affichage |     - | - |   - | - | 66 |  
