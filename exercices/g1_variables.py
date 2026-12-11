@@ -76,3 +76,10 @@ magasin_3 = 276.50
 moyenne = (magasin_1 + magasin_2 + magasin_3) / 3
 moyenne_arrondie = round(moyenne, 2)
 print("Le chiffre d'affaires moyen est :", moyenne_arrondie, "€")
+
+# Questions de réflexion 
+#1. L’opérateur % sert à déterminer le reste d’une division. Pour savoir si un nombre est pair ou impair, 
+# on le divise par 2 à l’aide de l’opérateur %. Si le reste est égal à 0, alors le nombre est pair.
+#2. Les parenthèses sont importantes parce qu'elles indiquent d'effectuer d'abord l'addition 
+# des trois chiffres d'affaires, puis de diviser le résultat par 3.
+# Sans parenthèses seul le chiffre d'affaire du magasin 3 sera diviser par 3.
