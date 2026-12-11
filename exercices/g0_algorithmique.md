@@ -249,8 +249,8 @@ Message affiché :
 
 | **Je sais...**                              | **0 à 3** |
 |---------------------------------------------|-----------|
-| Identifier les entrées, les traitements et les sorties |    3       |
-| Écrire un pseudo-code avec une condition    |           |2
-| Écrire un pseudo-code avec une boucle       |           |2|
-| Dessiner un logigramme                      |           |3|
-| Faire la trace d'un algorithme              |           |2|
+| Identifier les entrées, les traitements et les sorties | 3 |
+| Écrire un pseudo-code avec une condition    |      2   |
+| Écrire un pseudo-code avec une boucle       |      2   |
+| Dessiner un logigramme                      |      3   |
+| Faire la trace d'un algorithme              |      2   |
