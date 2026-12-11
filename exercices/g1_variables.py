@@ -83,3 +83,15 @@ print("Le chiffre d'affaires moyen est :", moyenne_arrondie, "€")
 #2. Les parenthèses sont importantes parce qu'elles indiquent d'effectuer d'abord l'addition 
 # des trois chiffres d'affaires, puis de diviser le résultat par 3.
 # Sans parenthèses seul le chiffre d'affaire du magasin 3 sera diviser par 3.
+
+#-----------Application 1.4 - Comparer-----------------------------
+
+ca_riom = 279.10
+objectif_riom = 300
+print(ca_riom >= objectif_riom)
+print(ca_riom != 0)
+print(12 % 6 == 0 and 12 // 6 == 2)
+
+#1.False
+#2.True
+#3.True
