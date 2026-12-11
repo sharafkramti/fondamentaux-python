@@ -147,10 +147,11 @@ Cas 3 : Issoire:  Pour une commande de 40 €, le montant est inférieur à 60 �
 
 # Vérifier un algorithme avec un tableau de suivi
 
-| Etape | Montant |  ville|   Frais de livraison | Prix totle de commande  | Totale cumulé |
-|---|---|
-| Initialisation |  -  | - |   - |- | 0 |
-| Tour 1 |  -  | Riom |   6.5 |18.5 | 18.5 |
-| Tour 2 |   30  | Clermont Ferrand |   3 | 33 | 51.5 |
-| Tour 3 |   8 | Issoire |   6.5 | 14.5 | 66 |   
-| Fin de boucle, affichage |     - | - |   - | - | 66 |  
+
+| Étape                    | Montant | Ville             | Frais de livraison | Prix total de commande | Total cumulé |
+|--------------------------|---------|-------------------|-------------------|------------------------|--------------|
+| Initialisation           | -       | -                 | -                 | -                      | 0 €          |
+| Tour 1                   | 12 €    | Riom              | 6,50 €            | 18,50 €                | 18,50 €      |
+| Tour 2                   | 30 €    | Clermont-Ferrand  | 3 €               | 33 €                   | 51,50 €      |
+| Tour 3                   | 8 €     | Issoire           | 6,50 €            | 14,50 €                | 66 €         |
+| Fin de boucle, affichage | -       | -                 | -                 | -                      | **66 €**     |
