@@ -124,3 +124,64 @@ print(2 * 3 > 5 or 20 / 4 < 6) # True
 print(4 ** 2 != 2 * 8) # false
 
 #---------Application 1.6 - Formater un résultat---------
+# Question de réflexion  
+# Pour respecter le format monétaire, qui comporte toujours
+#  deux chiffres après la virgule (les centimes).
+
+#--------Application 1.7 - Convertir-------
+#1
+prix_ht = float(input("Entrez le prix hors taxe : "))
+prix_ttc = prix_ht * 1.055
+print(f"Prix TTC : {prix_ttc:.2f} €")
+#2 
+quantite = input("Entrez une quantité : ")
+resultat = quantite * 2
+print(resultat)
+
+# Questions de reflexion
+#1. J'ai obtenu 55 au lieu de 10, parce que Python a considéré la quantité comme un texte et l'a répétée deux fois. 
+# Il n'a pas signalé d'erreur parce que la multiplication d'une chaîne de caractères par un entier est autorisée en Python.
+#2. Python affiche une erreur parce que int() 
+# ne peut pas convertir directement un texte contenant un nombre décimal.
+#3. Parce que Python ne peut pas deviner le type de donnée que l'utilisateur souhaite saisir.
+#  La valeur peut être un nombre, un prix, un nom ou une ville. Il faut donc utiliser int()
+#  ou float() pour convertir le texte selon le besoin.
+
+#--------------- Activité de fin de guide : la caisse de l'épicerie-------------
+
+
+# --- Activité de fin de guide ---
+
+
+produit = input("Nom du produit : ")
+quantite = int(input("Quantité : "))
+prix_unitaire = float(input("Prix unitaire : "))
+montant = quantite * prix_unitaire
+remise = montant >= 50
+montant_final = montant - montant * 0.1 * remise
+ca_journee = float(input("CA déjà réalisé aujourd'hui : "))
+nouveau_ca = ca_journee + montant_final
+print("====================")
+print(f"Produit : {produit}")
+print(f"Quantité : {quantite}")
+print(f"Prix unitaire : {prix_unitaire:.2f} €")
+print(f"Montant : {montant:.2f} €")
+print(f"Remise appliquée : {remise}")
+print(f"À payer : {montant_final:.2f} €")
+print(f"CA de la journée : {nouveau_ca:.2f} €")
+print("====================")
+
+# Questions de réflexion 
+#Les entrées : le nom du produit, la quantité, le prix unitaire et le chiffre
+#  d'affaires déjà réalisé dans la journée.
+#Le traitement : le calcul du montant de la vente, la vérification de l'application de la remise de 10 % et le calcul
+#  du nouveau chiffre d'affaires de la journée.
+#Les sorties : l'affichage du ticket de caisse avec les informations du produit, le montant à payer, la remise appliquée
+#  et le chiffre d'affaires de la journée.
+#2. Cette ligne m'a demandé plus de réflexion montant_final = montant - montant * 0.1 * remise
+#   Parce que je devais comprendre comment Python utilise les valeurs True et False dans un calcul 
+#   pour appliquer ou non la remise de 10 %.
+#3. Si on saisit une quantité négative, Python effectue quand même le calcul
+#  et affiche un montant négatif ou incorrect.
+#  Le programme ne devrait pas accepter une quantité négative, car une quantité de produits vendus doit
+#  être supérieure à 0. Il faudrait ajouter une vérification pour empêcher cette saisie.
