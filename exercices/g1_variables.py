@@ -37,7 +37,42 @@ print(type(code_postal))
 
 # 2.Le numéro de téléphone doit également être stocké dans une chaîne de caractères str, car il peut commencer par 0 et n'est pas utilisé pour effectuer des calculs.
 
-#L'âge doit être stocké dans un entier (int), car il peut être utilisé pour calculer, par exemple, la tranche d'âge d'une population.
+# L'âge doit être stocké dans un entier (int), car il peut être utilisé pour calculer, par exemple, la tranche d'âge d'une population.
 
-#La note doit être stockée dans un nombre (float ou int), afin de pouvoir effectuer des calculs, comme le calcul d'une moyenne.
-# 
+# La note doit être stockée dans un nombre (float ou int), afin de pouvoir effectuer des calculs, comme le calcul d'une moyenne.
+
+
+#--------Application 1.3 - Calculer comme une ou un Data Analyst----------
+
+# 1. Le montant d'une vente de 4 fromages de chèvre à 5.80 € pièce.
+
+quantite = 4
+prix_piece = 5.80
+montant_vente = quantite * prix_piece
+print("Le montant total de la vente est :", montant_vente, "€")
+
+#2. Le prix TTC d'un produit à 12 € HT avec une TVA de 5,5 %.
+
+prix_ht = 12
+tva = 5.5
+montant_tva = prix_ht * tva / 100
+prix_ttc = prix_ht + montant_tva
+print("Prix TTC est :", prix_ttc, "€")
+
+#3. Le nombre de cartons complets pour 50 bouteilles de jus, sachant qu'un carton contient 6 bouteilles (//), et le nombre de bouteilles restantes (%).
+
+nombre_bouteilles = 50
+bouteilles_par_carton = 6
+cartons_complets = nombre_bouteilles // bouteilles_par_carton
+bouteilles_restantes = nombre_bouteilles % bouteilles_par_carton
+print("Nombre de cartons complets :", cartons_complets)
+print("Nombre de bouteilles restantes :", bouteilles_restantes)
+
+#4.Le chiffre d'affaires moyen par magasin, si les trois magasins ont fait 377.50 €, 279.10 € et 276.50 €. Arrondissez à 2 décimales.
+
+magasin_1 = 377.50
+magasin_2 = 279.10
+magasin_3 = 276.50
+moyenne = (magasin_1 + magasin_2 + magasin_3) / 3
+moyenne_arrondie = round(moyenne, 2)
+print("Le chiffre d'affaires moyen est :", moyenne_arrondie, "€")
