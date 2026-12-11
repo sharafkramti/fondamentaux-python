@@ -192,7 +192,6 @@ Cas 3 : Issoire:  Pour une commande de 40 €, le montant est inférieur à 60 �
 1. Pseudo code
 
 DÉBUT
-
     montants ← [45, 120, 30, 80]
     objectif ← 300
 
@@ -252,6 +251,6 @@ Message affiché :
 |---------------------------------------------|-----------|
 | Identifier les entrées, les traitements et les sorties |    3       |
 | Écrire un pseudo-code avec une condition    |           |2
-| Écrire un pseudo-code avec une boucle       |           |2
-| Dessiner un logigramme                      |           |3
-| Faire la trace d'un algorithme              |           |2
+| Écrire un pseudo-code avec une boucle       |           |2|
+| Dessiner un logigramme                      |           |3|
+| Faire la trace d'un algorithme              |           |2|
