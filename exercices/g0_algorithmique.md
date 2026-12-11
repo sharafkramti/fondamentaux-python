@@ -155,3 +155,35 @@ Cas 3 : Issoire:  Pour une commande de 40 €, le montant est inférieur à 60 �
 | Tour 2                   | 30 €    | Clermont-Ferrand  | 3 €               | 33 €                   | 51,50 €      |
 | Tour 3                   | 8 €     | Issoire           | 6,50 €            | 14,50 €                | 66 €         |
 | Fin de boucle, affichage | -       | -                 | -                 | -                      | **66 €**     |
+
+# Application 0.5 - Faire la trace d'un algorithme
+
+1. Tableau de suivi
+
+| Tour             | q  | Compteur | Somme |
+|------------------|----|----------|-------|
+| Initialisation   | -  | 0        | 0     |
+| Tour 1           | 5  | 1        | 5     |
+| Tour 2           | 0  | 1        | 5     |
+| Tour 3           | 12 | 2        | 17    |
+| Tour 4           | 3  | 3        | 20    |
+| Tour 5           | 0  | 3        | 20    |
+| Tour 6           | 7  | 4        | 27    |
+| Fin de boucle    | -  | 4        | 27    |
+
+2. la valeur afficher Somme/ competur = 27 / 4  = 6.75
+
+3. Cet algorithme calcule la moyenne des quantités strictement non nulles de la liste.
+ . si q > 0 Cette condition permet d'exclure les valeurs nulles du calcul afin de ne pas fausser l'analyse de la moyenne des quantités non nulles.
+. Si toutes les quantités sont nulles, l'algorithme essaierait de calculer 0 / 0, ce qui correspond à une division impossible .
+
+# 7. Exercice de validation des acquis
+  
+ 
+1. **Faux :** Une boucle qui ne s'arrête jamais entraîne une exécution infinie du programme.
+
+2. **Faux :** Une décision dans un logigramme est représentée par un losange.
+
+3. **Vrai :** `total ← total + 1` signifie qu'on ajoute 1 à la valeur actuelle de la variable `total`.
+
+4. **Faux :** L'ordre des instructions est important, car un algorithme doit respecter une logique d'exécution. Une instruction exécutée avant une autre peut modifier le résultat ou provoquer une erreur si les variables ne sont pas encore initialisées.
