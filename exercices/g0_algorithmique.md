@@ -135,6 +135,12 @@ Fin
 ![logigrammme](captures/logigramme.png)
 
 # Questions de reflexion
-1. Combien de losanges (décisions) contient votre logigramme ? Pourquoi ce nombre ?
-2. Testez votre algorithme avec trois cas : 75 € à Riom, 40 € à Clermont-Ferrand, 40 € à Issoire. Obtenez-vous 75 €, 43 € et 46,50 € ?
-3. Que se passe-t-il si la ville est écrite « clermont-ferrand » en minuscules ? Est-ce un problème d'algorithme ou de données ?
+
+1. Mon logigramme contient deux losanges (décisions). Ce nombre s’explique par les deux conditions à vérifier : d’abord, si le montant de la commande est supérieur ou égal à 60 €, puis, si le client habite à Clermont-Ferrand, afin de déterminer les frais de livraison.
+2. Cas 1 : Riom:  Pour une commande de 75 €, la livraison est gratuite puisque le montant est supérieur à 60 €. Le prix total à payer est donc de 75 €.
+
+Cas 2 : Clermont-Ferrand:  Pour une commande de 40 €, le montant est inférieur à 60 €. Comme le client habite à Clermont-Ferrand, les frais de livraison sont de 3 €. Le prix total à payer est donc de 43 €.
+
+Cas 3 : Issoire:  Pour une commande de 40 €, le montant est inférieur à 60 €. Comme Issoire n'appartient pas à Clermont-Ferrand, les frais de livraison sont de 6,50 €. Le prix total à payer est donc de 46,50 €.
+
+3. Je pense que si le nom de la ville « Clermont-Ferrand » est écrit en minuscules, le programme risque de ne pas reconnaître la ville. Cela peut entraîner un problème lors du traitement des données.
