@@ -95,3 +95,32 @@ print(12 % 6 == 0 and 12 // 6 == 2)
 #1.False
 #2.True
 #3.True
+#--------------Application 1.5 - Combiner des conditions----------
+
+quantite = 8
+prix_unitaire = 5.80
+categorie = "Crèmerie"
+montant = quantite * prix_unitaire
+print(montant > 40 and categorie == "Crèmerie")
+print(quantite <= 0 or quantite > 100)
+print(not (categorie == "Boissons"))
+# 1. True
+# 2. False
+# 3. True
+# Question de réflexion
+# car une quantité ne peut pas être
+#  à la fois inférieure ou égale à 0 et supérieure à 100.
+
+#---------Exercice éclair - Dix questions, dix lignes de code---------
+print(8 % 2 == 0) # True
+print(45 % 7) #3
+print(3 ** 5) #243
+print(12 + 15 + 7 > 30) # True
+print(25 / 5 >= 6) # False
+print(4 * 5 == 20) # True
+print(6 + 9 < 20 - 10) # False
+print(10 > 5 and 2 < 3) # True
+print(2 * 3 > 5 or 20 / 4 < 6) # True
+print(4 ** 2 != 2 * 8) # false
+
+#---------Application 1.6 - Formater un résultat---------
