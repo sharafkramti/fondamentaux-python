@@ -187,3 +187,71 @@ Cas 3 : Issoire:  Pour une commande de 40 €, le montant est inférieur à 60 �
 3. **Vrai :** `total ← total + 1` signifie qu'on ajoute 1 à la valeur actuelle de la variable `total`.
 
 4. **Faux :** L'ordre des instructions est important, car un algorithme doit respecter une logique d'exécution. Une instruction exécutée avant une autre peut modifier le résultat ou provoquer une erreur si les variables ne sont pas encore initialisées.
+# Partie B - Le magasin a-t-il atteint son objectif ?
+
+1. Pseudo code
+
+DÉBUT
+
+    montants ← [45, 120, 30, 80]
+    objectif ← 300
+
+    chiffre_affaires ← 0
+    nombre_ventes ← 0
+
+    POUR chaque montant DE montants FAIRE
+
+        chiffre_affaires ← chiffre_affaires + montant
+        nombre_ventes ← nombre_ventes + 1
+
+    FIN POUR
+
+    AFFICHER "Chiffre d'affaires :", chiffre_affaires
+    AFFICHER "Nombre de ventes :", nombre_ventes
+
+    SI chiffre_affaires >= objectif ALORS
+
+        AFFICHER "Objectif atteint"
+
+    SINON
+
+        manque ← objectif - chiffre_affaires
+        AFFICHER "Objectif non atteint, il manque", manque, "€"
+
+    FIN SI
+
+FIN
+
+2. Le logigramme magasin
+
+![logigrammme](captures/logigramme-magasin.png)
+
+3. Trace
+
+| Étape           | Montant | Chiffre d'affaires | Nombre de ventes |
+|-----------------|---------|--------------------|------------------|
+| Initialisation  | -       | 0                  | 0                |
+| Tour 1           | 45      | 45                 | 1                |
+| Tour 2           | 120     | 165                | 2                |
+| Tour 3           | 30      | 195                | 3                |
+| Tour 4           | 80      | 275                | 4                |
+| Fin de boucle    | -       | 275                | 4                |
+
+Chiffre d'affaires : 275 €
+
+Nombre de ventes : 4
+
+Message affiché :
+
+« Objectif non atteint, il manque 25 € »
+
+# Partie C - Auto-évaluation
+
+
+| **Je sais...**                              | **0 à 3** |
+|---------------------------------------------|-----------|
+| Identifier les entrées, les traitements et les sorties |    3       |
+| Écrire un pseudo-code avec une condition    |           |2
+| Écrire un pseudo-code avec une boucle       |           |2
+| Dessiner un logigramme                      |           |3
+| Faire la trace d'un algorithme              |           |2
