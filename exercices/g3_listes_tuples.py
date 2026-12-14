@@ -154,7 +154,7 @@ meilleurs_trois = sorted(analyse, reverse=True)[:3]
 print("Les trois meilleurs chiffres :", meilleurs_trois)
 jours_ligne = "-".join(jours)
 print(jours_ligne)
-# question de reflexion:
+# questions de reflexion:
 # 1 On a fait la correction dans une copie parce qu'un tuple est une structure de données non modifiable en Python.
 #  Garder la donnée brute permet de conserver les valeurs originales, de pouvoir les comparer avec les données corrigées et d'éviter de perdre les informations de départ.
 # 2 C'est justifié si la plus petite valeur correspond à une erreur de mesure ou à une valeur anormale qui ne représente pas la réalité.
